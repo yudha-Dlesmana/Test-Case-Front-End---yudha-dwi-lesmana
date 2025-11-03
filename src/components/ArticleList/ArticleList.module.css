@@ -1,0 +1,59 @@
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  font-family: sans-serif;
+  border: 0.063rem solid #a56565;
+  table-layout: fixed;
+}
+
+.table th,
+.table td {
+  border: 0.063rem solid #ddd;
+  padding: 0.75rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.table th {
+  text-align: center;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 1.8rem;
+  color: white;
+}
+
+.titleRow {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.button {
+  margin-left: 10px;
+  padding: 0.25rem 0.6rem;
+  border: none;
+  border-radius: 4px;
+  background-color: #1677ff;
+  color: white;
+  cursor: pointer;
+  font-size: 0.8rem;
+  transition: background-color 0.2s ease;
+}
+
+.button:hover {
+  background-color: #0958d9;
+}
+
+.body {
+  margin-top: 4px;
+  color: #555;
+  line-height: 1.4;
+  font-size: 0.9rem;
+  width: 100%;
+  text-align: justify;
+  text-justify: inter-word;
+  word-break: break-word;
+}
+
