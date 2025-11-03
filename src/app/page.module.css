@@ -23,6 +23,7 @@
   width: 100%;
   max-width: 800px;
   flex-direction: column;
+  gap: 2rem;
   align-items: flex-start;
   justify-content: space-between;
   background-color: var(--foreground);

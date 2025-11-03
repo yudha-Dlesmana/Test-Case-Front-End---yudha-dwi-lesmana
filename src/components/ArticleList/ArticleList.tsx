@@ -19,8 +19,6 @@ export default function ArticleLists({ data }: { data: Post[] }){
 
   return (
     <div className={style.tableContainer}>
-
-    
     <table className={style.table}>
       <thead>
         <tr>
@@ -28,7 +26,7 @@ export default function ArticleLists({ data }: { data: Post[] }){
         </tr>
       </thead>
       <tbody>
-        {data.map((post: any, index: number) => (
+        {data.map((post: any) => (
           <tr key={post.id}>
             <td>
               <div>
