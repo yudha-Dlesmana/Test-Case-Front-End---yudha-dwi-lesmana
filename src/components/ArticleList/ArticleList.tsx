@@ -18,6 +18,9 @@ export default function ArticleLists({ data }: { data: Post[] }){
   }
 
   return (
+    <div className={style.tableContainer}>
+
+    
     <table className={style.table}>
       <thead>
         <tr>
@@ -49,6 +52,7 @@ export default function ArticleLists({ data }: { data: Post[] }){
         ))}
       </tbody>
     </table>
+    </div>
 
   )
 
