@@ -2,12 +2,12 @@
   max-width: 700px;
   margin: 2rem auto;
   padding: 2rem;
-  background-color: #1f2937; /* gelap untuk kontras */
+  background-color: #1f2937; 
   color: #fff;
   border-radius: 0.75rem;
   box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.3);
   font-family: 'Inter', sans-serif;
-  overflow-x: auto; /* untuk scroll horizontal jika table lebar */
+  overflow-x: auto; 
 }
 
 .table {
