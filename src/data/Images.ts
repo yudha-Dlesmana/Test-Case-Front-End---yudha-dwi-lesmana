@@ -1,0 +1,17 @@
+export const ImagesURL = [
+  "https://picsum.photos/id/5/300/200",
+  "https://picsum.photos/id/8/300/200",
+  "https://picsum.photos/id/2/300/200",
+  "https://picsum.photos/id/3/300/200",
+  "https://picsum.photos/id/1/300/200",
+  "https://picsum.photos/id/4/300/200",
+  "https://picsum.photos/id/0/300/200",
+  "https://picsum.photos/id/10/300/200",
+  "https://picsum.photos/id/11/300/200",
+  "https://picsum.photos/id/13/300/200",
+  "https://picsum.photos/id/15/300/200",
+  "https://picsum.photos/id/12/300/200",
+  "https://picsum.photos/id/19/300/200",
+  "https://picsum.photos/id/17/300/200",
+  "https://picsum.photos/id/7/300/200",
+];
