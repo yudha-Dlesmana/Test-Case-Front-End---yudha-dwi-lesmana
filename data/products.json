@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Produk A",
+    "price": 10000,
+    "category": "Elektronik"
+  },
+  {
+    "id": 2,
+    "name": "Produk B",
+    "price": 15000,
+    "category": "Elektronik"
+  },
+  {
+    "id": 3,
+    "name": "Produk C",
+    "price": 20000,
+    "category": "Alat Tulis"
+  },
+  {
+    "id": 4,
+    "name": "Produk D",
+    "price": 25000,
+    "category": "Alat Tulis"
+  },
+  {
+    "id": 5,
+    "name": "Produk E",
+    "price": 30000,
+    "category": "Pakaian"
+  },
+  {
+    "id": 6,
+    "name": "Produk F",
+    "price": 35000,
+    "category": "Pakaian"
+  },
+  {
+    "id": 7,
+    "name": "Produk G",
+    "price": 40000,
+    "category": "Elektronik"
+  },
+  {
+    "id": 8,
+    "name": "Produk H",
+    "price": 45000,
+    "category": "Alat Tulis"
+  },
+  {
+    "id": 9,
+    "name": "Produk I",
+    "price": 50000,
+    "category": "Pakaian"
+  },
+  {
+    "id": 10,
+    "name": "Produk J",
+    "price": 55000,
+    "category": "Elektronik"
+  },
+  {
+    "id": 11,
+    "name": "Produk K",
+    "price": 60000,
+    "category": "Pakaian"
+  },
+  {
+    "id": 12,
+    "name": "Produk L",
+    "price": 65000,
+    "category": "Alat Tulis"
+  },
+  {
+    "id": 13,
+    "name": "Produk M",
+    "price": 70000,
+    "category": "Elektronik"
+  },
+  {
+    "id": 14,
+    "name": "Produk N",
+    "price": 75000,
+    "category": "Pakaian"
+  },
+  {
+    "id": 15,
+    "name": "Produk O",
+    "price": 80000,
+    "category": "Alat Tulis"
+  },
+  {
+    "id": 16,
+    "name": "Produk P",
+    "price": 85000,
+    "category": "Elektronik"
+  },
+  {
+    "id": 17,
+    "name": "Produk Q",
+    "price": 90000,
+    "category": "Pakaian"
+  },
+  {
+    "id": 18,
+    "name": "Produk R",
+    "price": 95000,
+    "category": "Alat Tulis"
+  },
+  {
+    "id": 19,
+    "name": "Produk S",
+    "price": 100000,
+    "category": "Elektronik"
+  },
+  {
+    "id": 20,
+    "name": "Produk T",
+    "price": 105000,
+    "category": "Pakaian"
+  }
+]
