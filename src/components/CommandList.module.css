@@ -1,0 +1,51 @@
+.commandList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 8px;
+  width: 100%;
+}
+
+.commandItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--foreground);
+  border: 1px solid var(--button-secondary-border);
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  font-family: 'Fira Code', monospace;
+  color: var(--text-primary);
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+  gap: 1rem;
+}
+
+.commandItem:hover {
+  background-color: var(--button-secondary-hover);
+  border-color: var(--text-secondary);
+}
+
+.commandItem code {
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  overflow-wrap: anywhere;
+}
+
+.copyButton {
+  background-color: var(--text-primary);
+  color: var(--background);
+  border: none;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 0.3rem 0.6rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.copyButton:hover {
+  background-color: var(--button-primary-hover);
+}
